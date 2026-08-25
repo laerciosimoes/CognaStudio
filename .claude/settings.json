@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(pnpm dev *)",
+      "Bash(disown)",
+      "Read(//tmp/**)",
+      "Bash(lsof -i :1420 -sTCP:LISTEN)",
+      "Bash(cargo test *)",
+      "Bash(cargo clippy *)",
+      "Bash(pnpm add *)",
+      "Bash(pnpm -v)",
+      "Bash(cargo fmt *)",
+      "Bash(echo \"---exit: $?---\")",
+      "Bash(echo \"fmt exit: $?\")"
+    ]
+  }
+}

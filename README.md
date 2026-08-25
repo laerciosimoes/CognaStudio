@@ -4,6 +4,19 @@
 
 CognaStudio is a local-first, open-source desktop workspace for creating books and other structured knowledge artifacts with AI assistance.
 
+# CognaStudio
+
+**The open-source IDE for knowledge creation.**
+
+CognaStudio is a local-first workspace for creating, evolving and publishing knowledge artifacts with AI assistance.
+
+Instead of chatting with AI, you work on structured projects composed of versioned artifacts such as briefs, outlines, research, chapters, documentation and more.
+
+Everything is stored as plain files (Markdown + YAML), works offline, is Git-friendly, and supports multiple LLM providers including OpenAI, Anthropic, Ollama and LM Studio.
+
+CognaStudio transforms AI from a chatbot into a structured workspace for creating complex intellectual work.
+
+
 ## Current vertical slice
 
 - Create a book workspace in any local folder
